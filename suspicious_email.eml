@@ -1,0 +1,25 @@
+Delivered-To: victim@target-organization.com
+Received: by 2002:a05:620a:248b:: with SMTP id q11csp2013854wkn;
+        Wed, 1 Jul 2026 08:12:44 -0700 (PDT)
+Return-Path: <spoofed-noreply@secure-paypal-update.net>
+Received-SPF: fail (google.com: domain of spoofed-noreply@secure-paypal-update.net does not designate 192.0.2.45 as permitted sender)
+Authentication-Results: mx.google.com;
+       spf=fail (google.com: domain of secure-paypal-update.net does not designate 192.0.2.45 as permitted sender) smtp.mailfrom=spoofed-noreply@secure-paypal-update.net;
+       dkim=fail (signature verification failed) header.i=@paypal.com;
+       dmarc=fail (p=REJECT sp=REJECT) d=paypal.com
+From: "PayPal Security Team" <service@paypal.com>
+To: victim@target-organization.com
+Subject: URGENT: Your Account Has Been Suspended - Verify Identity Immediately!
+Date: Wed, 1 Jul 2026 15:12:30 +0000
+Content-Type: text/html; charset="UTF-8"
+
+<html>
+<body>
+<p>Dear Customer,</p>
+<p>We detected unusual login attempts to your PayPal account from an unrecognized device in Russia. For your security, we have <b>temporarily restricted</b> access to your funds.</p>
+<p>To restore your account functionality, you must verify your identity within 24 hours. Failure to comply will lead to permanent account termination.</p>
+<p><a href="http://login.paypal-security-verification-portal.com/update/auth">Click Here to Verify Your Account Now</a></p>
+<p>Thank you for your prompt attention to this security matter.</p>
+<p>Sincerely,<br>PayPal Security Support Team</p>
+</body>
+</html>
